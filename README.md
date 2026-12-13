@@ -24,9 +24,12 @@ Marca (texto)
 Memoria RAM en GB (entero mayor que cero)
 Opciones del menú (números enteros).
 Número del equipo a elegir de la lista.
+
 Proceso
-~ Se piden por teclado los datos de 3 equipos. Cada uno se crea con el constructor (inicia disponible y sin daños) y se agrega a un vector<Computadora> con push_back().
-~ Se muestra un menú en bucle hasta que el usuario elige salir:
+1~ Se piden por teclado los datos de 3 equipos. Cada uno se crea con el constructor (inicia disponible y sin daños) y se agrega a un vector<Computadora> con push_back().
+
+2~ Se muestra un menú en bucle hasta que el usuario elige salir:
+
 Opción	Acción
 1	Elegir un equipo de la lista
 2	asignar(): solo si está disponible y sin daños
@@ -38,8 +41,9 @@ Opción	Acción
 8	Registrar un equipo nuevo
 0	Salir
 
-~ Cada método valida su condición y muestra un mensaje claro cuando la operación no puede realizarse (por ejemplo: "No se puede asignar: el equipo A1 esta danado.").
-~ setMemoriaRAM() rechaza valores menores o iguales a cero.
+3~ Cada método valida su condición y muestra un mensaje claro cuando la operación no puede realizarse (por ejemplo: "No se puede asignar: el equipo A1 esta danado.").
+
+4~ setMemoriaRAM() rechaza valores menores o iguales a cero.
 
 Estructura de la clase Computadora
 Atributos privados: codigo, marca, memoriaRAM, disponible, danada.
