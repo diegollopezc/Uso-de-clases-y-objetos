@@ -1,3 +1,4 @@
+
 # Uso de clases y objetos en C++
 
 Lista de objetos en C++ - Laboratorio de Informática
@@ -70,7 +71,12 @@ Estados posibles: Disponible, Ocupado, Danado.
 8. Mensajes claros cuando una operación no pueda realizarse. Cumplido en las líneas 74 a 145 y 323.
 
 ## Capturas de pantalla
-
+<img width="1065" height="163" alt="Captura de pantalla 2026-12-13 091349" src="https://github.com/user-attachments/assets/1720c1c8-e1cd-49c0-84d4-36e620cabdb5" />
+<img width="956" height="93" alt="Captura de pantalla 2026-12-13 091325" src="https://github.com/user-attachments/assets/e487c4b3-09ac-4e83-a55d-58ae9a26632a" />
+<img width="672" height="96" alt="Captura de pantalla 2026-12-13 091255" src="https://github.com/user-attachments/assets/a2cea344-8260-4faf-8cf6-40aa19ee1987" />
+<img width="957" height="987" alt="Captura de pantalla 2026-12-13 091155" src="https://github.com/user-attachments/assets/e396d076-d72d-410d-9bb2-e778eaad00e2" />
+<img width="842" height="308" alt="Captura de pantalla 2026-12-13 091116" src="https://github.com/user-attachments/assets/bfe1b6bf-9130-4beb-81a9-ef899f1c0abc" />
+<img width="897" height="231" alt="Captura de pantalla 2026-12-13 091023" src="https://github.com/user-attachments/assets/c772f302-50a5-49dd-8408-3194b4f1a5a8" />
 
 
 ## Compilar y ejecutar
